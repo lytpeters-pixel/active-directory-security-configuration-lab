@@ -1,0 +1,30 @@
+[
+  {
+    "control": "ldap_signing",
+    "declared": "required",
+    "expected": "required",
+    "status": "meets_lab_baseline",
+    "follow_up": "Review legacy client compatibility and validate signing at the domain controller."
+  },
+  {
+    "control": "ldap_channel_binding",
+    "declared": "always",
+    "expected": "always",
+    "status": "meets_lab_baseline",
+    "follow_up": "Verify TLS client compatibility and review channel binding audit events before enforcing."
+  },
+  {
+    "control": "laps_managed",
+    "declared": "enabled",
+    "expected": "enabled",
+    "status": "meets_lab_baseline",
+    "follow_up": "Deploy Windows LAPS for supported members and review password read permissions."
+  },
+  {
+    "control": "privileged_group_audit",
+    "declared": "enabled",
+    "expected": "enabled",
+    "status": "meets_lab_baseline",
+    "follow_up": "Enable auditing for security group changes and verify event collection."
+  }
+]

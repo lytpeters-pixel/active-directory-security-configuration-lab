@@ -1,0 +1,19 @@
+Python 3.9.6
+test_baseline_separates_missing_from_weak_evidence (test_ad_review.DirectoryPolicyTests) ... ok
+test_hardened_configuration_meets_all_four_lab_rules (test_ad_review.DirectoryPolicyTests) ... ok
+test_rejects_out_of_scope_and_malformed_values (test_ad_review.DirectoryPolicyTests) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+
+Python 3.12.16
+test_baseline_separates_missing_from_weak_evidence (test_ad_review.DirectoryPolicyTests.test_baseline_separates_missing_from_weak_evidence) ... ok
+test_hardened_configuration_meets_all_four_lab_rules (test_ad_review.DirectoryPolicyTests.test_hardened_configuration_meets_all_four_lab_rules) ... ok
+test_rejects_out_of_scope_and_malformed_values (test_ad_review.DirectoryPolicyTests.test_rejects_out_of_scope_and_malformed_values) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

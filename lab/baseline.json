@@ -1,0 +1,1 @@
+{"environment":"isolated-lab","policies":{"ldap_signing":"optional","ldap_channel_binding":"when_supported","privileged_group_audit":"disabled"}}
